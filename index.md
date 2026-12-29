@@ -829,24 +829,6 @@ The following Microsoft documentation provides additional technical guidance.
 
 ---
 
-## About the Author
 
-**Divyani Rajani**
-
-Power Platform Solution Architect with experience in enterprise application architecture, Microsoft Dataverse, Power Apps, Power Automate, security, governance, integration, and application lifecycle management.
-
-My work focuses on designing scalable, maintainable, and secure enterprise solutions that balance business requirements, technical complexity, and operational sustainability.
-
----
-
-## Disclaimer
-
-This article presents generalized architectural principles and reusable design patterns based on professional experience.
-
-It does not disclose confidential customer information, proprietary implementation details, or customer-specific configurations.
-
-Any proposed capabilities or illustrative scenarios are identified as such and should not be interpreted as claims of completed customer implementations.
-
-The views expressed are my own and do not represent any employer or customer.
 
 **© 2026 Divyani Rajani**
